@@ -42,5 +42,5 @@ jobs:
           context: .
           push: true
           tags: |
-            ghcr.io/${{ github.repository_owner }}/task-manager-api:latest
-            ghcr.io/${{ github.repository_owner }}/task-manager-api:prod
+            ghcr.io/zakiaa777/task-manager-api:latest
+            ghcr.io/zakiaa777/task-manager-api:prod
